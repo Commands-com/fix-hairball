@@ -10,8 +10,16 @@
     "developer-tools",
     "refactor"
   ],
+  "homepage": "https://github.com/Commands-com/fix-hairball#readme",
+  "bugs": {
+    "url": "https://github.com/Commands-com/fix-hairball/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Commands-com/fix-hairball.git"
+  },
   "bin": {
-    "fix-hairball": "./bin/fix-hairball.js"
+    "fix-hairball": "bin/fix-hairball.js"
   },
   "files": [
     "bin",
