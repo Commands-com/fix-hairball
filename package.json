@@ -1,0 +1,28 @@
+{
+  "name": "fix-hairball",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Run commands-com quality until your code earns an A.",
+  "keywords": [
+    "code-quality",
+    "cli",
+    "commands-com",
+    "developer-tools",
+    "refactor"
+  ],
+  "bin": {
+    "fix-hairball": "./bin/fix-hairball.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "commands-com": "^0.2.0"
+  },
+  "engines": {
+    "node": ">=20.19"
+  },
+  "license": "MIT"
+}
